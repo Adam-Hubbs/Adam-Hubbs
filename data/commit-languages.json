@@ -76091,5 +76091,1326 @@
         "deletions": 0
       }
     ]
+  },
+  "208ac4fb0bfd461a138227e72f1df0129b16a2a2": {
+    "repo": "y2analytics/y2artisan",
+    "date": "2026-12-03T11:06:33.000-07:00",
+    "files": [
+      {
+        "filename": ".github/workflows/release-system-file-image.yml",
+        "additions": 17,
+        "deletions": 0
+      }
+    ]
+  },
+  "bb3cb0fe2194d89bdde5a75293c0825c1570f01d": {
+    "repo": "y2analytics/y2artisan",
+    "date": "2026-12-03T13:52:10.000-07:00",
+    "files": [
+      {
+        "filename": ".github/dependabot.yml",
+        "additions": 15,
+        "deletions": 0
+      },
+      {
+        "filename": ".github/workflows/release-system-file-image.yml",
+        "additions": 17,
+        "deletions": 0
+      },
+      {
+        "filename": "R/gg_grouped_y2.R",
+        "additions": 38,
+        "deletions": 31
+      },
+      {
+        "filename": "tests/testthat/test_gg_grouped_y2.R",
+        "additions": 16,
+        "deletions": 17
+      }
+    ]
+  },
+  "a8039a250bfcf49f4341f83d75f14c89db0bd1f2": {
+    "repo": "y2analytics/y2artisan",
+    "date": "2026-12-03T11:05:39.000-07:00",
+    "files": [
+      {
+        "filename": ".github/dependabot.yml",
+        "additions": 15,
+        "deletions": 0
+      }
+    ]
+  },
+  "d12e730567a980a3a3ca0d90cf1ce163614dd17b": {
+    "repo": "y2analytics/y2artisan",
+    "date": "2026-12-03T11:39:02.000-07:00",
+    "files": [
+      {
+        "filename": "R/gg_grouped_y2.R",
+        "additions": 38,
+        "deletions": 31
+      }
+    ]
+  },
+  "822a9b8c61232feb0003cb7c1b279108e26bee71": {
+    "repo": "y2analytics/y2conjoint",
+    "date": "2026-12-02T14:58:36.000-07:00",
+    "files": [
+      {
+        "filename": ".github/dependabot.yaml",
+        "additions": 15,
+        "deletions": 0
+      },
+      {
+        "filename": ".github/dependabot.yml",
+        "additions": 15,
+        "deletions": 0
+      },
+      {
+        "filename": ".github/workflows/release-file-system-image.yaml",
+        "additions": 17,
+        "deletions": 0
+      },
+      {
+        "filename": "DESCRIPTION",
+        "additions": 2,
+        "deletions": 0
+      },
+      {
+        "filename": "NAMESPACE",
+        "additions": 1,
+        "deletions": 0
+      },
+      {
+        "filename": "R/collected-df.R",
+        "additions": 1,
+        "deletions": 2
+      },
+      {
+        "filename": "R/collection.R",
+        "additions": 16,
+        "deletions": 4
+      },
+      {
+        "filename": "R/competitive-set.R",
+        "additions": 2,
+        "deletions": 2
+      },
+      {
+        "filename": "R/conjoint-df.R",
+        "additions": 2,
+        "deletions": 2
+      },
+      {
+        "filename": "R/crosswalk.R",
+        "additions": 38,
+        "deletions": 0
+      },
+      {
+        "filename": "R/product.R",
+        "additions": 1,
+        "deletions": 1
+      },
+      {
+        "filename": "R/scenario.R",
+        "additions": 92,
+        "deletions": 13
+      },
+      {
+        "filename": "R/sensitivity.R",
+        "additions": 8,
+        "deletions": 8
+      },
+      {
+        "filename": "README.md",
+        "additions": 1,
+        "deletions": 1
+      },
+      {
+        "filename": "README.qmd",
+        "additions": 1,
+        "deletions": 1
+      },
+      {
+        "filename": "man/collected_df.Rd",
+        "additions": 1,
+        "deletions": 2
+      },
+      {
+        "filename": "man/collection.Rd",
+        "additions": 21,
+        "deletions": 4
+      },
+      {
+        "filename": "man/competitive_set.Rd",
+        "additions": 2,
+        "deletions": 2
+      },
+      {
+        "filename": "man/compute_product_utility.Rd",
+        "additions": 1,
+        "deletions": 1
+      },
+      {
+        "filename": "man/conjoint_df.Rd",
+        "additions": 1,
+        "deletions": 1
+      },
+      {
+        "filename": "man/crosswalk.Rd",
+        "additions": 44,
+        "deletions": 0
+      },
+      {
+        "filename": "man/product.Rd",
+        "additions": 1,
+        "deletions": 1
+      },
+      {
+        "filename": "man/product_output_names.Rd",
+        "additions": 34,
+        "deletions": 0
+      },
+      {
+        "filename": "man/run_scenario.Rd",
+        "additions": 2,
+        "deletions": 2
+      },
+      {
+        "filename": "man/sensitivity_analysis.Rd",
+        "additions": 5,
+        "deletions": 5
+      },
+      {
+        "filename": "tests/testthat/_snaps/scenario.md",
+        "additions": 10,
+        "deletions": 0
+      },
+      {
+        "filename": "tests/testthat/test-scenario.R",
+        "additions": 86,
+        "deletions": 1
+      },
+      {
+        "filename": "vignettes/.gitignore",
+        "additions": 2,
+        "deletions": 0
+      },
+      {
+        "filename": "vignettes/y2conjoint.qmd",
+        "additions": 138,
+        "deletions": 47
+      }
+    ]
+  },
+  "153baf5bf6793e5e4e2065740ed62652691f7b49": {
+    "repo": "y2analytics/y2conjoint",
+    "date": "2026-12-03T10:43:42.000-07:00",
+    "files": [
+      {
+        "filename": ".github/dependabot.yaml",
+        "additions": 0,
+        "deletions": 15
+      },
+      {
+        "filename": "NAMESPACE",
+        "additions": 3,
+        "deletions": 1
+      },
+      {
+        "filename": "NEWS.md",
+        "additions": 3,
+        "deletions": 1
+      },
+      {
+        "filename": "R/modification.R",
+        "additions": 8,
+        "deletions": 8
+      },
+      {
+        "filename": "R/price-to-numeric.R",
+        "additions": 43,
+        "deletions": 0
+      },
+      {
+        "filename": "R/sensitivity.R",
+        "additions": 11,
+        "deletions": 8
+      },
+      {
+        "filename": "R/willingness-to-pay.R",
+        "additions": 0,
+        "deletions": 791
+      },
+      {
+        "filename": "R/wtp.R",
+        "additions": 573,
+        "deletions": 0
+      },
+      {
+        "filename": "man/price_to_numeric.Rd",
+        "additions": 25,
+        "deletions": 0
+      },
+      {
+        "filename": "man/sensitivity_analysis.Rd",
+        "additions": 11,
+        "deletions": 8
+      },
+      {
+        "filename": "man/willingness_to_pay.Rd",
+        "additions": 0,
+        "deletions": 185
+      },
+      {
+        "filename": "man/wtp.Rd",
+        "additions": 118,
+        "deletions": 0
+      },
+      {
+        "filename": "man/wtp_between.Rd",
+        "additions": 106,
+        "deletions": 0
+      },
+      {
+        "filename": "tests/testthat/_snaps/price-to-numeric.md",
+        "additions": 18,
+        "deletions": 0
+      },
+      {
+        "filename": "tests/testthat/_snaps/willingness-to-pay.md",
+        "additions": 0,
+        "deletions": 125
+      },
+      {
+        "filename": "tests/testthat/_snaps/wtp.md",
+        "additions": 103,
+        "deletions": 0
+      },
+      {
+        "filename": "tests/testthat/test-price-to-numeric.R",
+        "additions": 30,
+        "deletions": 0
+      },
+      {
+        "filename": "tests/testthat/test-sensitivity.R",
+        "additions": 18,
+        "deletions": 5
+      },
+      {
+        "filename": "tests/testthat/test-willingness-to-pay.R",
+        "additions": 0,
+        "deletions": 439
+      },
+      {
+        "filename": "tests/testthat/test-wtp.R",
+        "additions": 317,
+        "deletions": 0
+      },
+      {
+        "filename": "vignettes/y2conjoint.qmd",
+        "additions": 39,
+        "deletions": 49
+      }
+    ]
+  },
+  "2fa393abc2608e5756ddde6a7a65e86e6317ff15": {
+    "repo": "y2analytics/y2conjoint",
+    "date": "2026-12-03T13:50:51.000-07:00",
+    "files": [
+      {
+        "filename": ".github/workflows/R-CMD-check.yaml",
+        "additions": 1,
+        "deletions": 10
+      },
+      {
+        "filename": "DESCRIPTION",
+        "additions": 1,
+        "deletions": 1
+      },
+      {
+        "filename": "R/zzz.R",
+        "additions": 8,
+        "deletions": 2
+      },
+      {
+        "filename": "tests/testthat/_snaps/collection.md",
+        "additions": 6,
+        "deletions": 6
+      },
+      {
+        "filename": "tests/testthat/_snaps/competitive-set.md",
+        "additions": 4,
+        "deletions": 4
+      }
+    ]
+  },
+  "9b05ec7c83eb460cdccb82e29fc3604e7cd1cb76": {
+    "repo": "y2analytics/y2artisan",
+    "date": "2026-12-03T11:04:39.000-07:00",
+    "files": [
+      {
+        "filename": "tests/testthat/test_gg_grouped_y2.R",
+        "additions": 16,
+        "deletions": 17
+      }
+    ]
+  },
+  "7935949c159ee8dda9d48d146aae865210dd1b93": {
+    "repo": "y2analytics/y2conjoint",
+    "date": "2026-12-03T13:49:27.000-07:00",
+    "files": [
+      {
+        "filename": ".github/dependabot.yaml",
+        "additions": 0,
+        "deletions": 15
+      },
+      {
+        "filename": "DESCRIPTION",
+        "additions": 1,
+        "deletions": 0
+      },
+      {
+        "filename": "NAMESPACE",
+        "additions": 3,
+        "deletions": 0
+      },
+      {
+        "filename": "NEWS.md",
+        "additions": 3,
+        "deletions": 0
+      },
+      {
+        "filename": "R/modification.R",
+        "additions": 105,
+        "deletions": 0
+      },
+      {
+        "filename": "R/price-to-numeric.R",
+        "additions": 43,
+        "deletions": 0
+      },
+      {
+        "filename": "R/product.R",
+        "additions": 31,
+        "deletions": 2
+      },
+      {
+        "filename": "R/scenario.R",
+        "additions": 8,
+        "deletions": 2
+      },
+      {
+        "filename": "R/sensitivity.R",
+        "additions": 13,
+        "deletions": 108
+      },
+      {
+        "filename": "R/wtp.R",
+        "additions": 573,
+        "deletions": 0
+      },
+      {
+        "filename": "man/price_to_numeric.Rd",
+        "additions": 25,
+        "deletions": 0
+      },
+      {
+        "filename": "man/sensitivity_analysis.Rd",
+        "additions": 11,
+        "deletions": 8
+      },
+      {
+        "filename": "man/wtp.Rd",
+        "additions": 118,
+        "deletions": 0
+      },
+      {
+        "filename": "man/wtp_between.Rd",
+        "additions": 106,
+        "deletions": 0
+      },
+      {
+        "filename": "tests/testthat/_snaps/price-to-numeric.md",
+        "additions": 18,
+        "deletions": 0
+      },
+      {
+        "filename": "tests/testthat/_snaps/wtp.md",
+        "additions": 103,
+        "deletions": 0
+      },
+      {
+        "filename": "tests/testthat/test-price-to-numeric.R",
+        "additions": 30,
+        "deletions": 0
+      },
+      {
+        "filename": "tests/testthat/test-sensitivity.R",
+        "additions": 18,
+        "deletions": 5
+      },
+      {
+        "filename": "tests/testthat/test-wtp.R",
+        "additions": 317,
+        "deletions": 0
+      },
+      {
+        "filename": "vignettes/y2conjoint.qmd",
+        "additions": 57,
+        "deletions": 5
+      }
+    ]
+  },
+  "aaf5fe7a6e914cfc2c133591bcb540dec996a47d": {
+    "repo": "y2analytics/y2conjoint",
+    "date": "2026-11-19T15:09:58.000-07:00",
+    "files": [
+      {
+        "filename": "DESCRIPTION",
+        "additions": 1,
+        "deletions": 0
+      },
+      {
+        "filename": "NAMESPACE",
+        "additions": 1,
+        "deletions": 0
+      },
+      {
+        "filename": "NEWS.md",
+        "additions": 1,
+        "deletions": 0
+      },
+      {
+        "filename": "R/perturbation.R",
+        "additions": 105,
+        "deletions": 0
+      },
+      {
+        "filename": "R/product.R",
+        "additions": 31,
+        "deletions": 2
+      },
+      {
+        "filename": "R/scenario.R",
+        "additions": 8,
+        "deletions": 2
+      },
+      {
+        "filename": "R/sensitivity.R",
+        "additions": 3,
+        "deletions": 101
+      },
+      {
+        "filename": "R/willingness-to-pay.R",
+        "additions": 791,
+        "deletions": 0
+      },
+      {
+        "filename": "man/willingness_to_pay.Rd",
+        "additions": 185,
+        "deletions": 0
+      },
+      {
+        "filename": "tests/testthat/_snaps/willingness-to-pay.md",
+        "additions": 125,
+        "deletions": 0
+      },
+      {
+        "filename": "tests/testthat/test-willingness-to-pay.R",
+        "additions": 439,
+        "deletions": 0
+      },
+      {
+        "filename": "vignettes/y2conjoint.qmd",
+        "additions": 62,
+        "deletions": 0
+      }
+    ]
+  },
+  "5114bc07601539d710ed1e1608e127a2a729f2a0": {
+    "repo": "y2analytics/y2conjoint",
+    "date": "2026-12-03T13:00:32.000-07:00",
+    "files": [
+      {
+        "filename": "R/modification.R",
+        "additions": 6,
+        "deletions": 6
+      },
+      {
+        "filename": "R/sensitivity.R",
+        "additions": 6,
+        "deletions": 6
+      },
+      {
+        "filename": "R/wtp.R",
+        "additions": 5,
+        "deletions": 5
+      },
+      {
+        "filename": "man/sensitivity_analysis.Rd",
+        "additions": 1,
+        "deletions": 1
+      },
+      {
+        "filename": "man/wtp.Rd",
+        "additions": 1,
+        "deletions": 1
+      },
+      {
+        "filename": "tests/testthat/test-sensitivity.R",
+        "additions": 10,
+        "deletions": 10
+      },
+      {
+        "filename": "tests/testthat/test-wtp.R",
+        "additions": 10,
+        "deletions": 10
+      },
+      {
+        "filename": "vignettes/y2conjoint.qmd",
+        "additions": 2,
+        "deletions": 2
+      }
+    ]
+  },
+  "7c67eb08081ea6d4e883175260af12fdbbcc7f4f": {
+    "repo": "y2analytics/y2conjoint",
+    "date": "2026-11-20T15:35:10.000-07:00",
+    "files": [
+      {
+        "filename": ".github/workflows/R-CMD-check.yaml",
+        "additions": 0,
+        "deletions": 9
+      }
+    ]
+  },
+  "a0c46953903b51a7e6897cb7ce58edc150118004": {
+    "repo": "y2analytics/y2conjoint",
+    "date": "2026-11-20T09:59:09.000-07:00",
+    "files": [
+      {
+        "filename": "vignettes/y2conjoint.qmd",
+        "additions": 4,
+        "deletions": 12
+      }
+    ]
+  },
+  "e98d534bb78bd09f1bb8e1b583a499bddb1ee41f": {
+    "repo": "y2analytics/y2conjoint",
+    "date": "2026-12-03T10:47:36.000-07:00",
+    "files": [
+      {
+        "filename": ".github/workflows/release-file-system-image.yaml",
+        "additions": 3,
+        "deletions": 3
+      }
+    ]
+  },
+  "27eeefbce6a0d6fc99af924357165a37be169de0": {
+    "repo": "y2analytics/y2conjoint",
+    "date": "2026-11-20T09:58:21.000-07:00",
+    "files": [
+      {
+        "filename": "DESCRIPTION",
+        "additions": 1,
+        "deletions": 1
+      },
+      {
+        "filename": "R/zzz.R",
+        "additions": 8,
+        "deletions": 2
+      },
+      {
+        "filename": "tests/testthat/_snaps/collection.md",
+        "additions": 6,
+        "deletions": 6
+      },
+      {
+        "filename": "tests/testthat/_snaps/competitive-set.md",
+        "additions": 4,
+        "deletions": 4
+      }
+    ]
+  },
+  "52bbadd3f4a4b4f14eae9fa83bfa5bcafea9ee6b": {
+    "repo": "y2analytics/y2conjoint",
+    "date": "2026-12-03T13:49:45.000-07:00",
+    "files": [
+      {
+        "filename": "R/modification.R",
+        "additions": 6,
+        "deletions": 6
+      },
+      {
+        "filename": "R/sensitivity.R",
+        "additions": 6,
+        "deletions": 6
+      },
+      {
+        "filename": "R/wtp.R",
+        "additions": 5,
+        "deletions": 5
+      },
+      {
+        "filename": "man/sensitivity_analysis.Rd",
+        "additions": 1,
+        "deletions": 1
+      },
+      {
+        "filename": "man/wtp.Rd",
+        "additions": 1,
+        "deletions": 1
+      },
+      {
+        "filename": "tests/testthat/test-sensitivity.R",
+        "additions": 10,
+        "deletions": 10
+      },
+      {
+        "filename": "tests/testthat/test-wtp.R",
+        "additions": 10,
+        "deletions": 10
+      },
+      {
+        "filename": "vignettes/y2conjoint.qmd",
+        "additions": 2,
+        "deletions": 2
+      }
+    ]
+  },
+  "42016d070d3366a750af756c15720a5d0822b33c": {
+    "repo": "y2analytics/y2conjoint",
+    "date": "2026-11-20T15:35:17.000-07:00",
+    "files": [
+      {
+        "filename": ".github/workflows/R-CMD-check.yaml",
+        "additions": 1,
+        "deletions": 1
+      }
+    ]
+  },
+  "42b705083ad3bd0adad4a6904798990a77117268": {
+    "repo": "y2analytics/y2conjoint",
+    "date": "2026-12-03T13:49:56.000-07:00",
+    "files": [
+      {
+        "filename": ".github/workflows/release-file-system-image.yaml",
+        "additions": 3,
+        "deletions": 3
+      }
+    ]
+  },
+  "72bef015bf6419b0e1ac7b976650de7badbf12d7": {
+    "repo": "y2analytics/y2conjoint",
+    "date": "2026-12-03T13:50:35.000-07:00",
+    "files": [
+      {
+        "filename": ".github/dependabot.yaml",
+        "additions": 0,
+        "deletions": 15
+      },
+      {
+        "filename": ".github/workflows/release-file-system-image.yaml",
+        "additions": 3,
+        "deletions": 3
+      },
+      {
+        "filename": "DESCRIPTION",
+        "additions": 1,
+        "deletions": 0
+      },
+      {
+        "filename": "NAMESPACE",
+        "additions": 3,
+        "deletions": 0
+      },
+      {
+        "filename": "NEWS.md",
+        "additions": 3,
+        "deletions": 0
+      },
+      {
+        "filename": "R/modification.R",
+        "additions": 105,
+        "deletions": 0
+      },
+      {
+        "filename": "R/price-to-numeric.R",
+        "additions": 43,
+        "deletions": 0
+      },
+      {
+        "filename": "R/product.R",
+        "additions": 31,
+        "deletions": 2
+      },
+      {
+        "filename": "R/scenario.R",
+        "additions": 8,
+        "deletions": 2
+      },
+      {
+        "filename": "R/sensitivity.R",
+        "additions": 19,
+        "deletions": 114
+      },
+      {
+        "filename": "R/wtp.R",
+        "additions": 573,
+        "deletions": 0
+      },
+      {
+        "filename": "man/price_to_numeric.Rd",
+        "additions": 25,
+        "deletions": 0
+      },
+      {
+        "filename": "man/sensitivity_analysis.Rd",
+        "additions": 12,
+        "deletions": 9
+      },
+      {
+        "filename": "man/wtp.Rd",
+        "additions": 118,
+        "deletions": 0
+      },
+      {
+        "filename": "man/wtp_between.Rd",
+        "additions": 106,
+        "deletions": 0
+      },
+      {
+        "filename": "tests/testthat/_snaps/price-to-numeric.md",
+        "additions": 18,
+        "deletions": 0
+      },
+      {
+        "filename": "tests/testthat/_snaps/wtp.md",
+        "additions": 103,
+        "deletions": 0
+      },
+      {
+        "filename": "tests/testthat/test-price-to-numeric.R",
+        "additions": 30,
+        "deletions": 0
+      },
+      {
+        "filename": "tests/testthat/test-sensitivity.R",
+        "additions": 28,
+        "deletions": 15
+      },
+      {
+        "filename": "tests/testthat/test-wtp.R",
+        "additions": 317,
+        "deletions": 0
+      },
+      {
+        "filename": "vignettes/y2conjoint.qmd",
+        "additions": 66,
+        "deletions": 6
+      }
+    ]
+  },
+  "e8da140a0511f86f714e69528d8a7428774cb53b": {
+    "repo": "y2analytics/y2municipal",
+    "date": "2026-12-03T13:51:52.000-07:00",
+    "files": [
+      {
+        "filename": ".github/workflows/release-file-system-image.yml",
+        "additions": 1,
+        "deletions": 1
+      },
+      {
+        "filename": "NEWS.md",
+        "additions": 4,
+        "deletions": 0
+      },
+      {
+        "filename": "R/topline_freqs.R",
+        "additions": 11,
+        "deletions": 1
+      },
+      {
+        "filename": "tests/testthat/test-topline_freqs-grouped-values.R",
+        "additions": 31,
+        "deletions": 0
+      },
+      {
+        "filename": "tests/testthat/test-topline_freqs.R",
+        "additions": 1,
+        "deletions": 1
+      }
+    ]
+  },
+  "6722dbb8be0e40607c9a549245258e5d4ea86070": {
+    "repo": "y2analytics/y2municipal",
+    "date": "2026-08-18T10:43:38.000-06:00",
+    "files": [
+      {
+        "filename": "README.Rmd",
+        "additions": 8,
+        "deletions": 14
+      },
+      {
+        "filename": "README.md",
+        "additions": 59,
+        "deletions": 30
+      }
+    ]
+  },
+  "7c1aa3fff39eec7dee4e9ea4875c1b0ee7338bf2": {
+    "repo": "y2analytics/y2municipal",
+    "date": "2026-08-18T10:25:16.000-06:00",
+    "files": [
+      {
+        "filename": ".github/workflows/R-CMD-check.yaml",
+        "additions": 63,
+        "deletions": 0
+      },
+      {
+        "filename": ".github/workflows/air-format.yaml",
+        "additions": 46,
+        "deletions": 0
+      },
+      {
+        "filename": ".github/workflows/jarl-check.yaml",
+        "additions": 18,
+        "deletions": 0
+      },
+      {
+        "filename": ".github/workflows/release-file-system-image.yml",
+        "additions": 17,
+        "deletions": 0
+      },
+      {
+        "filename": ".github/workflows/test-coverage.yaml",
+        "additions": 20,
+        "deletions": 6
+      }
+    ]
+  },
+  "720e979f90d32fbf6c520be72311b0324b2a5a11": {
+    "repo": "y2analytics/y2municipal",
+    "date": "2026-10-29T08:55:37.000-06:00",
+    "files": [
+      {
+        "filename": "NEWS.md",
+        "additions": 4,
+        "deletions": 0
+      },
+      {
+        "filename": "R/topline_freqs.R",
+        "additions": 11,
+        "deletions": 1
+      },
+      {
+        "filename": "tests/testthat/test-topline_freqs-grouped-values.R",
+        "additions": 31,
+        "deletions": 0
+      },
+      {
+        "filename": "tests/testthat/test-topline_freqs.R",
+        "additions": 1,
+        "deletions": 1
+      }
+    ]
+  },
+  "64ea60e7269b71e615e773af0f4950dec1400093": {
+    "repo": "y2analytics/orderlabel",
+    "date": "2026-12-03T13:52:29.000-07:00",
+    "files": [
+      {
+        "filename": ".github/dependabot.yml",
+        "additions": 15,
+        "deletions": 0
+      },
+      {
+        "filename": ".github/workflows/release-file-system-image.yml",
+        "additions": 17,
+        "deletions": 0
+      }
+    ]
+  },
+  "738f91529b3133e2c80537825aefe3d679a64e0d": {
+    "repo": "y2analytics/y2municipal",
+    "date": "2026-08-18T10:37:37.000-06:00",
+    "files": [
+      {
+        "filename": "R/global_variables.R",
+        "additions": 1,
+        "deletions": 1
+      },
+      {
+        "filename": "y2municipal.Rproj",
+        "additions": 0,
+        "deletions": 22
+      }
+    ]
+  },
+  "8a01259121d8779c5c9bc86e99d8a2466720368b": {
+    "repo": "y2analytics/y2municipal",
+    "date": "2026-12-03T13:28:14.000-07:00",
+    "files": [
+      {
+        "filename": ".github/workflows/release-file-system-image.yml",
+        "additions": 1,
+        "deletions": 1
+      }
+    ]
+  },
+  "b90f1872fd3f3b580ded2b0633bac8bd71b0bc33": {
+    "repo": "y2analytics/y2municipal",
+    "date": "2026-12-03T13:51:27.000-07:00",
+    "files": [
+      {
+        "filename": ".git-blame-ignore-revs",
+        "additions": 2,
+        "deletions": 0
+      }
+    ]
+  },
+  "6f621af02228dfb90e3ecd18bf2c6e4cefff3eed": {
+    "repo": "y2analytics/y2municipal",
+    "date": "2026-08-18T10:28:30.000-06:00",
+    "files": [
+      {
+        "filename": ".Rbuildignore",
+        "additions": 2,
+        "deletions": 0
+      }
+    ]
+  },
+  "afa654e9835b110045a38c1de3c320a045555b91": {
+    "repo": "y2analytics/y2municipal",
+    "date": "2026-08-18T10:43:59.000-06:00",
+    "files": [
+      {
+        "filename": "DESCRIPTION",
+        "additions": 1,
+        "deletions": 1
+      }
+    ]
+  },
+  "c9b4d20db2af76096bfaf1ff7a715f1b522a28f4": {
+    "repo": "y2analytics/y2municipal",
+    "date": "2026-08-18T10:25:52.000-06:00",
+    "files": [
+      {
+        "filename": "R/global_variables.R",
+        "additions": 1,
+        "deletions": 2
+      },
+      {
+        "filename": "R/methodology.R",
+        "additions": 33,
+        "deletions": 20
+      },
+      {
+        "filename": "R/topline_appendix.R",
+        "additions": 5,
+        "deletions": 5
+      },
+      {
+        "filename": "R/topline_freqs.R",
+        "additions": 111,
+        "deletions": 125
+      },
+      {
+        "filename": "tests/testthat/test-methodology.R",
+        "additions": 37,
+        "deletions": 14
+      },
+      {
+        "filename": "tests/testthat/test-topline_appendix.R",
+        "additions": 2,
+        "deletions": 6
+      },
+      {
+        "filename": "tests/testthat/test-topline_freqs.R",
+        "additions": 32,
+        "deletions": 11
+      }
+    ]
+  },
+  "adffe549dc88d145f194250c33da81e922805325": {
+    "repo": "y2analytics/orderlabel",
+    "date": "2026-12-03T11:01:14.000-07:00",
+    "files": [
+      {
+        "filename": ".github/workflows/release-file-system-image.yml",
+        "additions": 17,
+        "deletions": 0
+      }
+    ]
+  },
+  "c11c50b250cd755d5b26a0b7e198eec590b59118": {
+    "repo": "y2analytics/y2clerk",
+    "date": "2026-12-03T10:01:29.000-07:00",
+    "files": [
+      {
+        "filename": "DESCRIPTION",
+        "additions": 0,
+        "deletions": 4
+      },
+      {
+        "filename": "NAMESPACE",
+        "additions": 0,
+        "deletions": 1
+      },
+      {
+        "filename": "NEWS.md",
+        "additions": 1,
+        "deletions": 0
+      },
+      {
+        "filename": "R/qnr_converter.R",
+        "additions": 0,
+        "deletions": 548
+      },
+      {
+        "filename": "man/qnr_converter.Rd",
+        "additions": 0,
+        "deletions": 27
+      }
+    ]
+  },
+  "5b9ed17fbaecedb9a8f9c16df464a7b3c47d270a": {
+    "repo": "y2analytics/orderlabel",
+    "date": "2026-12-03T11:01:08.000-07:00",
+    "files": [
+      {
+        "filename": ".github/dependabot.yml",
+        "additions": 15,
+        "deletions": 0
+      }
+    ]
+  },
+  "7a2d39b2acca9bb9bd8f1e3167dc312a60a52299": {
+    "repo": "y2analytics/y2clerk",
+    "date": "2026-12-03T10:29:40.000-07:00",
+    "files": [
+      {
+        "filename": ".github/dependabot.yml",
+        "additions": 15,
+        "deletions": 0
+      }
+    ]
+  },
+  "c071fc12f59da7aba13739a23cc75f3ee554ca28": {
+    "repo": "y2analytics/y2clerk",
+    "date": "2026-12-03T13:47:08.000-07:00",
+    "files": [
+      {
+        "filename": "DESCRIPTION",
+        "additions": 0,
+        "deletions": 4
+      },
+      {
+        "filename": "NAMESPACE",
+        "additions": 0,
+        "deletions": 1
+      },
+      {
+        "filename": "NEWS.md",
+        "additions": 1,
+        "deletions": 0
+      },
+      {
+        "filename": "R/qnr_converter.R",
+        "additions": 0,
+        "deletions": 548
+      },
+      {
+        "filename": "man/qnr_converter.Rd",
+        "additions": 0,
+        "deletions": 27
+      }
+    ]
+  },
+  "629effd82936ff814c4a771f25c8e8fbe27eecc8": {
+    "repo": "y2analytics/y2clerk",
+    "date": "2026-12-03T13:47:31.000-07:00",
+    "files": [
+      {
+        "filename": ".github/dependabot.yml",
+        "additions": 15,
+        "deletions": 0
+      }
+    ]
+  },
+  "dbf7de6260f13b68cdd315868ef5dd14ddf73e25": {
+    "repo": "y2analytics/y2clerk",
+    "date": "2026-12-03T10:10:08.000-07:00",
+    "files": [
+      {
+        "filename": "NEWS.md",
+        "additions": 1,
+        "deletions": 0
+      },
+      {
+        "filename": "R/conjoint-helper.R",
+        "additions": 10,
+        "deletions": 0
+      },
+      {
+        "filename": "R/freqs.R",
+        "additions": 2,
+        "deletions": 0
+      },
+      {
+        "filename": "R/multi_freqs.R",
+        "additions": 2,
+        "deletions": 0
+      },
+      {
+        "filename": "tests/testthat/test-conjoint.R",
+        "additions": 7,
+        "deletions": 0
+      }
+    ]
+  },
+  "117bd2ec5bca73c3e413dff44ef5f3ba923a778b": {
+    "repo": "y2analytics/y2clerk",
+    "date": "2026-12-03T09:48:37.000-07:00",
+    "files": [
+      {
+        "filename": "R/check-helpers.R",
+        "additions": 1,
+        "deletions": 3
+      },
+      {
+        "filename": "tests/testthat/test-freqs.R",
+        "additions": 15,
+        "deletions": 0
+      }
+    ]
+  },
+  "b7b983af41e56b7b17c72d0efd4f9d20af09d990": {
+    "repo": "y2analytics/y2clerk",
+    "date": "2026-12-03T13:46:54.000-07:00",
+    "files": [
+      {
+        "filename": "R/check-helpers.R",
+        "additions": 1,
+        "deletions": 3
+      },
+      {
+        "filename": "tests/testthat/test-freqs.R",
+        "additions": 15,
+        "deletions": 0
+      }
+    ]
+  },
+  "7d0bba0ba6d18dd8bf1cdcbfb6d4ba8a9450cbf4": {
+    "repo": "y2analytics/y2clerk",
+    "date": "2026-12-03T13:47:20.000-07:00",
+    "files": [
+      {
+        "filename": "NEWS.md",
+        "additions": 1,
+        "deletions": 0
+      },
+      {
+        "filename": "R/conjoint-helper.R",
+        "additions": 10,
+        "deletions": 0
+      },
+      {
+        "filename": "R/freqs.R",
+        "additions": 2,
+        "deletions": 0
+      },
+      {
+        "filename": "R/multi_freqs.R",
+        "additions": 2,
+        "deletions": 0
+      },
+      {
+        "filename": "tests/testthat/test-conjoint.R",
+        "additions": 7,
+        "deletions": 0
+      }
+    ]
+  },
+  "922f7378592a60b2dc6b61046e6593c2a2bb09f0": {
+    "repo": "Adam-Hubbs/y2clerk",
+    "date": "2026-12-03T17:21:13Z",
+    "files": [
+      {
+        "filename": ".github/workflows/release-file-system-image.yml",
+        "additions": 2,
+        "deletions": 2
+      }
+    ]
+  },
+  "94d65d056741c39ae875777abdef1ba3d673eeb0": {
+    "repo": "y2analytics/y2clerk",
+    "date": "2026-12-03T10:21:13.000-07:00",
+    "files": [
+      {
+        "filename": ".github/workflows/release-file-system-image.yml",
+        "additions": 2,
+        "deletions": 2
+      }
+    ]
+  },
+  "c075faa405781ce61097826309ec1bed51fea2eb": {
+    "repo": "Adam-Hubbs/y2clerk",
+    "date": "2026-12-03T17:23:37Z",
+    "files": [
+      {
+        "filename": ".github/workflows/release-file-system-image.yml",
+        "additions": 2,
+        "deletions": 2
+      }
+    ]
+  },
+  "84beda42e501e080d5627a07058a3c2d8885d570": {
+    "repo": "y2analytics/y2print",
+    "date": "2026-12-03T13:48:31.000-07:00",
+    "files": [
+      {
+        "filename": ".github/workflows/R-CMD-check.yaml",
+        "additions": 1,
+        "deletions": 1
+      },
+      {
+        "filename": ".github/workflows/air-format.yaml",
+        "additions": 1,
+        "deletions": 1
+      },
+      {
+        "filename": ".github/workflows/jarl-check.yaml",
+        "additions": 1,
+        "deletions": 1
+      },
+      {
+        "filename": ".github/workflows/test-coverage.yaml",
+        "additions": 1,
+        "deletions": 1
+      }
+    ]
+  },
+  "469d9ad86781ddacd9fb658250c465e81a7171be": {
+    "repo": "y2analytics/y2print",
+    "date": "2026-12-03T13:48:18.000-07:00",
+    "files": [
+      {
+        "filename": ".github/workflows/test-coverage.yaml",
+        "additions": 1,
+        "deletions": 1
+      }
+    ]
+  },
+  "ac2cc4493d6bf652f97aef88d0b4bdd87b5f2eac": {
+    "repo": "y2analytics/y2print",
+    "date": "2026-12-03T13:47:59.000-07:00",
+    "files": [
+      {
+        "filename": ".github/workflows/release-file-system-image.yaml",
+        "additions": 1,
+        "deletions": 1
+      }
+    ]
   }
 }
